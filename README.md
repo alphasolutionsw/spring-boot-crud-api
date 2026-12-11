@@ -90,4 +90,10 @@ src/main/java/dev/alphasolutions/tasks
 
 ## Need something similar?
 
-This is the kind of backend I build and fix: Java, Spring Boot, AWS and microservices. Find Alpha Solutions on Fiverr (`alphasolutionsw`).
+This is the kind of backend I build and fix: Java, Spring Boot, AWS and microservices.
+
+- [Fix a Spring Boot bug or add a REST API](https://www.fiverr.com/alphasolutionsw/fix-a-java-spring-boot-bug-or-add-a-rest-api)
+- [Upgrade your Java app to 17 or 21 and Spring Boot 3](https://www.fiverr.com/alphasolutionsw/upgrade-your-java-app-to-17-or-21-and-spring-boot-3)
+- [Alpha Solutions on Fiverr](https://www.fiverr.com/alphasolutionsw)
+
+See also: [spring-boot-2-to-3-migration](https://github.com/alphasolutionsw/spring-boot-2-to-3-migration), a worked example of the upgrade.
